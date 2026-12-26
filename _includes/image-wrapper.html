@@ -1,2 +1,2 @@
 
-{% assign file = include.file %}<a href="{{ file }}"><img src="{{ file }}"></a>
+{% assign file = include.file; assign title = include.title %}<a href="{{ file }}"><img title="{{ title }}" src="{{ file }}"></a>
